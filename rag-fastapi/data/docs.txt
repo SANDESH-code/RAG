@@ -1,0 +1,8 @@
+AI can be used to process satellite imagery and classify land types such as forest, water, and urban regions.
+Retrieval-Augmented Generation (RAG) retrieves relevant knowledge from a vector database and combines it with LLM output.
+Embeddings convert text into numerical vectors that represent semantic meaning.
+A vector database stores embeddings and performs fast similarity search to find relevant information.
+LangChain is a Python framework to build applications using LLMs, retrievers, prompts, and tools.
+FastAPI is a lightweight Python framework for building APIs and microservices.
+ArcGIS is a geographic information system (GIS) software suite developed by Esri for working with maps and geographic information. It allows users to create, analyze, manage, and share spatial data and maps. ArcGIS is widely used in fields such as urban planning, environmental science, emergency management, and business intelligence.
+
