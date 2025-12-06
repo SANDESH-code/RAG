@@ -1,28 +1,16 @@
-# 🚀 RAG System with LangChain, ChromaDB, FastAPI  
+RAG System with LangChain, ChromaDB, FastAPI
 
-A lightweight Retrieval-Augmented Generation (RAG) system built using:
+A lightweight and modular Retrieval-Augmented Generation (RAG) system that combines modern embedding models, vector search, and LLM reasoning.
+This project demonstrates how to build a production-ready RAG pipeline using:
 
+LangChain for orchestration
 
+Sentence Transformers (all-MiniLM-L6-v2) for embeddings
 
-- **LangChain**
+ChromaDB as the vector store
 
-- **Sentence Transformers (all-MiniLM-L6-v2)**
+HuggingFace LLM (Flan-T5-small) for generation
 
-- **Chroma Vector Database**
+FastAPI to expose the pipeline as an HTTP microservice
 
-- **HuggingFace LLM (Flan-T5-small)**
-
-- **FastAPI Microservice**
-
-
-
-This project creates a simple RAG pipeline and exposes it as an API.
-
-
-
----
-
-
-
-## 📌 Project Structure
-
+This repository is designed for beginners and developers who want to understand how RAG systems work under the hood — ingestion → embeddings → retrieval → generation → API.
